@@ -8,7 +8,6 @@ kelas = input("Masukkan kelas  : ")
 
 nama = nama.strip().title()
 kelas = kelas.strip().upper()
-
 kode = kelas + "-" + nim[-3:]
 
 print()
