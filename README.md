@@ -9,7 +9,7 @@
 | **Dosen Pengampu** | Zulqifli Hedrianto Tahir, ST., MT. |
 | **Bahasa** | Python 3 |
 
-**Isi repositori:** `Soal_1_kartu_peserta_praktikum.py` sampai `Soal_5_arsip_peserta_praktikum.py` (jawaban), gambar `Soal_*_terminal.png` (bukti hasil uji), dan file ini (penjelasan).
+**Isi repositori:** `Soal_1_kartu_peserta_praktikum.py` sampai `Soal_5_arsip_peserta_praktikum.py` (jawaban), gambar `gambar_soal_1.png` sampai `gambar_soal_5.png` (kode dan hasil uji terminal), dan file ini (penjelasan lengkap).
 
 # 1. Pendahuluan
 
@@ -46,7 +46,7 @@ Laporan ini menjelaskan lima program Python untuk MID Algoritma dan Pemrograman.
 
 ## 1.3 Cara pengujian
 
-Setiap data uji pada soal (A, B, dan C bila ada) diketik secara manual ketika program meminta masukan, lalu program dijalankan ulang untuk data uji berikutnya. Pada screenshot terminal, tulisan **biru** adalah data yang diketik pengguna dan tulisan putih adalah keluaran program. Dengan cara ini program mengikuti flowchart apa adanya: tepat satu `if-else` pada Soal 2, tepat satu loop pada Soal 3, dan tanpa loop pada Soal 4.
+Setiap data uji pada soal (A, B, dan C bila ada) diketik secara manual ketika program meminta masukan, lalu program dijalankan ulang untuk data uji berikutnya. Pada cuplikan terminal, teks yang mengikuti titik dua pada baris prompt (misalnya `Masukkan nama   : ...`) adalah data yang diketik pengguna, sedangkan baris sisanya adalah keluaran program. Dengan cara ini program mengikuti flowchart apa adanya: tepat satu `if-else` pada Soal 2, tepat satu loop pada Soal 3, dan tanpa loop pada Soal 4.
 
 **Mengapa tidak ada pengecekan input yang salah?** Flowchart tidak memuat percabangan pemeriksaan, dan soal menyatakan syarat datanya (NIM minimal tiga karakter tanpa spasi, harga tidak negatif, jumlah positif, nilai 0 sampai 100) sebagai asumsi, sehingga program hanya perlu memproses data yang valid.
 
@@ -63,11 +63,11 @@ Setiap data uji pada soal (A, B, dan C bila ada) diketik secara manual ketika pr
 
 ## 2.2 Kode program dan hasil
 
-![Kode soal 1](Soal_1_kode.jpg)
+![Kode dan hasil uji Soal 1](gambar_soal_1.png)
 
-*Kode Soal_1_kartu_peserta_praktikum.py (tangkapan layar editor)*
+*Gambar: kode (tangkapan layar editor) dan hasil uji dari terminal untuk Soal 1*
 
-Kode dalam bentuk teks:
+**Kode Soal_1_kartu_peserta_praktikum.py**
 
 ```python
 # NIM  : 22615089
@@ -90,13 +90,35 @@ print(f"{'Kelas':<6}: {kelas}")
 print(f"{'Kode':<6}: {kode}")
 ```
 
-![Soal 1 Uji A](Soal_1_Uji_A_terminal.png)
+**Hasil menjalankan dengan masukan data Uji A**
 
-*Menjalankan Soal_1_kartu_peserta_praktikum.py dengan masukan data Uji A (tulisan biru = diketik pengguna)*
+```text
+$ python Soal_1_kartu_peserta_praktikum.py
+Masukkan nama   :   ayu putri  
+Masukkan NIM    : 024005
+Masukkan kelas  :  sti-a 
 
-![Soal 1 Uji B](Soal_1_Uji_B_terminal.png)
+===== KARTU PESERTA PRAKTIKUM =====
+Nama  : Ayu Putri
+NIM   : 024005
+Kelas : STI-A
+Kode  : STI-A-005
+```
 
-*Menjalankan Soal_1_kartu_peserta_praktikum.py dengan masukan data Uji B (tulisan biru = diketik pengguna)*
+**Hasil menjalankan dengan masukan data Uji B**
+
+```text
+$ python Soal_1_kartu_peserta_praktikum.py
+Masukkan nama   :  bUDI santoso 
+Masukkan NIM    : 024012
+Masukkan kelas  :  sti-b 
+
+===== KARTU PESERTA PRAKTIKUM =====
+Nama  : Budi Santoso
+NIM   : 024012
+Kelas : STI-B
+Kode  : STI-B-012
+```
 
 ## 2.3 Penjelasan kode
 
@@ -150,7 +172,7 @@ Urutannya penting: `.strip()` lebih dulu supaya yang diubah sudah bersih. Hasiln
 | A | `Ayu Putri` | `STI-A` | `005` | `STI-A-005` |
 | B | `Budi Santoso` | `STI-B` | `012` | `STI-B-012` |
 
-Hasil pada screenshot output sama dengan tabel di atas. Prasyarat soal (NIM minimal tiga karakter, tanpa spasi) dipenuhi oleh kedua data uji sehingga program tidak perlu memeriksanya, sesuai flowchart yang tidak memuat percabangan.
+Hasil pada cuplikan output sama dengan tabel di atas. Prasyarat soal (NIM minimal tiga karakter, tanpa spasi) dipenuhi oleh kedua data uji sehingga program tidak perlu memeriksanya, sesuai flowchart yang tidak memuat percabangan.
 
 # 3. Soal 2 - Nota Pembelian Paket Praktikum
 
@@ -166,11 +188,11 @@ Hasil pada screenshot output sama dengan tabel di atas. Prasyarat soal (NIM mini
 
 ## 3.2 Kode program dan hasil
 
-![Kode soal 2](Soal_2_kode.jpg)
+![Kode dan hasil uji Soal 2](gambar_soal_2.png)
 
-*Kode Soal_2_nota_pembelian_paket_praktikum.py (tangkapan layar editor)*
+*Gambar: kode (tangkapan layar editor) dan hasil uji dari terminal untuk Soal 2*
 
-Kode dalam bentuk teks:
+**Kode Soal_2_nota_pembelian_paket_praktikum.py**
 
 ```python
 # NIM  : 22615089
@@ -202,17 +224,56 @@ print(f"{'Diskon':<10}: Rp {diskon:>12.2f}")
 print(f"{'Bayar':<10}: Rp {bayar:>12.2f}")
 ```
 
-![Soal 2 Uji A](Soal_2_Uji_A_terminal.png)
+**Hasil menjalankan dengan masukan data Uji A**
 
-*Menjalankan Soal_2_nota_pembelian_paket_praktikum.py dengan masukan data Uji A (tulisan biru = diketik pengguna)*
+```text
+$ python Soal_2_nota_pembelian_paket_praktikum.py
+Masukkan nama paket : Paket Kabel
+Masukkan harga      : 25000
+Masukkan jumlah     : 5
 
-![Soal 2 Uji B](Soal_2_Uji_B_terminal.png)
+===== NOTA PEMBELIAN =====
+Paket     : Paket Kabel    
+Jumlah    :               5
+Harga     : Rp     25000.00
+Subtotal  : Rp    125000.00
+Diskon    : Rp         0.00
+Bayar     : Rp    125000.00
+```
 
-*Menjalankan Soal_2_nota_pembelian_paket_praktikum.py dengan masukan data Uji B (tulisan biru = diketik pengguna)*
+**Hasil menjalankan dengan masukan data Uji B**
 
-![Soal 2 Uji C](Soal_2_Uji_C_terminal.png)
+```text
+$ python Soal_2_nota_pembelian_paket_praktikum.py
+Masukkan nama paket : Paket Kabel
+Masukkan harga      : 25000
+Masukkan jumlah     : 6
 
-*Menjalankan Soal_2_nota_pembelian_paket_praktikum.py dengan masukan data Uji C (tulisan biru = diketik pengguna)*
+===== NOTA PEMBELIAN =====
+Paket     : Paket Kabel    
+Jumlah    :               6
+Harga     : Rp     25000.00
+Subtotal  : Rp    150000.00
+Diskon    : Rp     15000.00
+Bayar     : Rp    135000.00
+```
+
+**Hasil menjalankan dengan masukan data Uji C**
+
+```text
+$ python Soal_2_nota_pembelian_paket_praktikum.py
+Masukkan nama paket : Paket Sensor
+Masukkan harga      : 37500.50
+Masukkan jumlah     : 4
+
+===== NOTA PEMBELIAN =====
+Paket     : Paket Sensor   
+Jumlah    :               4
+Harga     : Rp     37500.50
+Subtotal  : Rp    150002.00
+Diskon    : Rp     15000.20
+Bayar     : Rp    135001.80
+```
 
 ## 3.3 Penjelasan kode
 
@@ -260,7 +321,7 @@ Nilai di dalam tuple diambil dengan indeks yang dimulai dari 0: `produk[0]` adal
 | B | 25.000 x 6 = 150.000,00 | Ya, tepat batas (`if`) | 15.000,00 | 135.000,00 |
 | C | 37.500,50 x 4 = 150.002,00 | Ya (`if`) | 15.000,20 | 135.001,80 |
 
-Ketiga baris sesuai dengan output pada screenshot (angka pada output memakai titik desimal dan tanpa pemisah ribuan, mengikuti format `.2f`). Uji A menguji cabang `else`, Uji B menguji batas tepat 150.000, dan Uji C menguji harga desimal.
+Ketiga baris sesuai dengan output di atas (angka pada output memakai titik desimal dan tanpa pemisah ribuan, mengikuti format `.2f`). Uji A menguji cabang `else`, Uji B menguji batas tepat 150.000, dan Uji C menguji harga desimal.
 
 # 4. Soal 3 - Rekap Nilai Praktikum
 
@@ -274,11 +335,11 @@ Ketiga baris sesuai dengan output pada screenshot (angka pada output memakai tit
 
 ## 4.2 Kode program dan hasil
 
-![Kode soal 3](Soal_3_kode.jpg)
+![Kode dan hasil uji Soal 3](gambar_soal_3.png)
 
-*Kode Soal_3_rekap_nilai_praktikum.py (tangkapan layar editor)*
+*Gambar: kode (tangkapan layar editor) dan hasil uji dari terminal untuk Soal 3*
 
-Kode dalam bentuk teks:
+**Kode Soal_3_rekap_nilai_praktikum.py**
 
 ```python
 # NIM  : 22615089
@@ -312,13 +373,51 @@ print("-" * 40)
 print(f"{'Rata-rata nilai akhir kelas':<30}{rata:>10.2f}")
 ```
 
-![Soal 3 Uji A](Soal_3_Uji_A_terminal.png)
+**Hasil menjalankan dengan masukan data Uji A**
 
-*Menjalankan Soal_3_rekap_nilai_praktikum.py dengan masukan data Uji A (tulisan biru = diketik pengguna)*
+```text
+$ python Soal_3_rekap_nilai_praktikum.py
+Nama mahasiswa 1 : Ayu
+Nilai tugas 1    : 80
+Nilai kuis 1     : 90
+Nama mahasiswa 2 : Budi
+Nilai tugas 2    : 75
+Nilai kuis 2     : 85
+Nama mahasiswa 3 : Citra
+Nilai tugas 3    : 90
+Nilai kuis 3     : 88
 
-![Soal 3 Uji B](Soal_3_Uji_B_terminal.png)
+Nama           Tugas      Kuis     Akhir
+----------------------------------------
+Ayu            80.00     90.00     84.00
+Budi           75.00     85.00     79.00
+Citra          90.00     88.00     89.20
+----------------------------------------
+Rata-rata nilai akhir kelas        84.07
+```
 
-*Menjalankan Soal_3_rekap_nilai_praktikum.py dengan masukan data Uji B (tulisan biru = diketik pengguna)*
+**Hasil menjalankan dengan masukan data Uji B**
+
+```text
+$ python Soal_3_rekap_nilai_praktikum.py
+Nama mahasiswa 1 : Dinda
+Nilai tugas 1    : 100
+Nilai kuis 1     : 90
+Nama mahasiswa 2 : Eko
+Nilai tugas 2    : 60
+Nilai kuis 2     : 70
+Nama mahasiswa 3 : Fani
+Nilai tugas 3    : 85
+Nilai kuis 3     : 75
+
+Nama           Tugas      Kuis     Akhir
+----------------------------------------
+Dinda         100.00     90.00     96.00
+Eko            60.00     70.00     64.00
+Fani           85.00     75.00     81.00
+----------------------------------------
+Rata-rata nilai akhir kelas        80.33
+```
 
 ## 4.3 Penjelasan kode
 
@@ -365,7 +464,7 @@ Sembilan baris `input()` meminta nama, nilai tugas, dan nilai kuis untuk tiga ma
 | B | Fani | 51,00 | 30,00 | 81,00 |
 | B | **Rata-rata** |  |  | (96 + 64 + 81) / 3 = 241 / 3 = **80,33** |
 
-Seluruh angka cocok dengan output pada screenshot.
+Seluruh angka cocok dengan output di atas.
 
 # 5. Soal 4 - Antrean Konsultasi Mahasiswa
 
@@ -381,11 +480,11 @@ Seluruh angka cocok dengan output pada screenshot.
 
 ## 5.2 Kode program dan hasil
 
-![Kode soal 4](Soal_4_kode.jpg)
+![Kode dan hasil uji Soal 4](gambar_soal_4.png)
 
-*Kode Soal_4_antrean_konsultasi_mahasiswa.py (tangkapan layar editor)*
+*Gambar: kode (tangkapan layar editor) dan hasil uji dari terminal untuk Soal 4*
 
-Kode dalam bentuk teks:
+**Kode Soal_4_antrean_konsultasi_mahasiswa.py**
 
 ```python
 # NIM  : 22615089
@@ -411,13 +510,37 @@ print("Jumlah tersisa  :", len(antrean))
 print("Dua terdepan    :", antrean[:2])
 ```
 
-![Soal 4 Uji A](Soal_4_Uji_A_terminal.png)
+**Hasil menjalankan dengan masukan data Uji A**
 
-*Menjalankan Soal_4_antrean_konsultasi_mahasiswa.py dengan masukan data Uji A (tulisan biru = diketik pengguna)*
+```text
+$ python Soal_4_antrean_konsultasi_mahasiswa.py
+Antrean ke-1    : Andi
+Antrean ke-2    : Budi
+Antrean ke-3    : Citra
+Nama baru       : Dinda
+Nama prioritas  : Eko
 
-![Soal 4 Uji B](Soal_4_Uji_B_terminal.png)
+Dilayani        : Eko
+Sisa antrean    : ['Andi', 'Budi', 'Citra', 'Dinda']
+Jumlah tersisa  : 4
+Dua terdepan    : ['Andi', 'Budi']
+```
 
-*Menjalankan Soal_4_antrean_konsultasi_mahasiswa.py dengan masukan data Uji B (tulisan biru = diketik pengguna)*
+**Hasil menjalankan dengan masukan data Uji B**
+
+```text
+$ python Soal_4_antrean_konsultasi_mahasiswa.py
+Antrean ke-1    : Fani
+Antrean ke-2    : Gilang
+Antrean ke-3    : Hana
+Nama baru       : Indra
+Nama prioritas  : Joko
+
+Dilayani        : Joko
+Sisa antrean    : ['Fani', 'Gilang', 'Hana', 'Indra']
+Jumlah tersisa  : 4
+Dua terdepan    : ['Fani', 'Gilang']
+```
 
 ## 5.3 Penjelasan kode
 
@@ -476,11 +599,11 @@ Program ini tidak memakai loop, sesuai permintaan soal: ketiga operasi cukup dil
 
 ## 6.2 Kode program dan hasil
 
-![Kode soal 5](Soal_5_kode.jpg)
+![Kode dan hasil uji Soal 5](gambar_soal_5.png)
 
-*Kode Soal_5_arsip_peserta_praktikum.py (tangkapan layar editor)*
+*Gambar: kode (tangkapan layar editor) dan hasil uji dari terminal untuk Soal 5*
 
-Kode dalam bentuk teks:
+**Kode Soal_5_arsip_peserta_praktikum.py**
 
 ```python
 # NIM  : 22615089
@@ -510,17 +633,42 @@ print("Isi peserta_praktikum.txt:")
 print(isi, end="")
 ```
 
-![Soal 5 Uji A](Soal_5_Uji_A_terminal.png)
+**Hasil menjalankan dengan masukan data Uji A**
 
-*Menjalankan Soal_5_arsip_peserta_praktikum.py dengan masukan data Uji A (tulisan biru = diketik pengguna)*
+```text
+$ python Soal_5_arsip_peserta_praktikum.py
+Peserta awal ke-1 : Ayu
+Peserta awal ke-2 : Budi
+Peserta awal ke-3 : Citra
+Peserta baru      : Dinda
 
-![Soal 5 Uji B](Soal_5_Uji_B_terminal.png)
+Isi peserta_praktikum.txt:
+Ayu
+Budi
+Citra
+Dinda
+```
 
-*Menjalankan Soal_5_arsip_peserta_praktikum.py dengan masukan data Uji B (tulisan biru = diketik pengguna)*
+**Hasil menjalankan dengan masukan data Uji B**
 
-![Isi peserta_praktikum.txt](Soal_5_isi_file_txt.png)
+```text
+$ python Soal_5_arsip_peserta_praktikum.py
+Peserta awal ke-1 : Eko
+Peserta awal ke-2 : Fani
+Peserta awal ke-3 : Gilang
+Peserta baru      : Hana
 
-*Isi berkas peserta_praktikum.txt setelah Uji B; tanda $ menunjukkan akhir tiap baris, termasuk baris terakhir*
+Isi peserta_praktikum.txt:
+Eko
+Fani
+Gilang
+Hana
+$ cat -A peserta_praktikum.txt
+Eko$
+Fani$
+Gilang$
+Hana$
+```
 
 ## 6.3 Penjelasan kode
 
@@ -571,7 +719,7 @@ Empat baris `input()` meminta tiga nama peserta awal dan satu `peserta_baru`; se
 | A | `Ayu`, `Budi`, `Citra`, `Dinda` |
 | B | `Eko`, `Fani`, `Gilang`, `Hana` (tanpa sisa nama Uji A karena mode `w`) |
 
-Screenshot isi berkas membuktikan bahwa setiap nama, termasuk `Hana` sebagai nama terakhir, diakhiri tanda `$` (newline), sesuai ketentuan soal.
+Isi berkas di atas membuktikan bahwa setiap nama, termasuk `Hana` sebagai nama terakhir, diakhiri tanda `$` (newline), sesuai ketentuan soal.
 
 # 7. Kesimpulan
 
